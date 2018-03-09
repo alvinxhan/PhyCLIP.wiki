@@ -14,7 +14,7 @@ MANUSCRIPT LINK
 
 Installation Instructions:
 * [Installing PhyCLIP on Linux](https://github.com/alvinxhan/PhyCLIP/wiki/Installing-PhyCLIP-on-Linux)
-* Installing PhyCLIP on Mac OS X
+* [Installing PhyCLIP on Mac OS X](https://github.com/alvinxhan/PhyCLIP/wiki/Installing-PhyCLIP-on-Mac-OS-X)
 * Installing PhyCLIP on Windows
 
 Documentation: 
