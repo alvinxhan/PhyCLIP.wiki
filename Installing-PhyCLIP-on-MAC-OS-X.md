@@ -1,1 +1,2 @@
-##Installing PhyCLIP on MAC OS X
+## Installing PhyCLIP on MAC OS X
+
