@@ -56,4 +56,19 @@ conda config --add channels http://conda.anaconda.org/gurobi
 conda install gurobi
 ```
 
-5. Install your Gurobi license. Visit the following [page](http://www.gurobi.com/documentation/7.5/quickstart_linux/retrieving_and_setting_up_.html#section:RetrieveLicense) for instructions. 
+5. Install your Gurobi license.  
+After registering and requesting for an academic license, you will be brought to a license detail page with instructions to install your gurobi license. Note that you will need to be connected to the internet from a recognized academic domain to successfully install it. Visit [here](http://www.gurobi.com/documentation/7.5/quickstart_linux/retrieving_and_setting_up_.html#section:RetrieveLicense) and [here](http://www.gurobi.com/documentation/7.5/quickstart_linux/retrieving_a_free_academic.html#subsection:academiclicense) for more details. 
+
+### Step 3: Build PhyCLIP from source. 
+#### PhyCLIP-GLPK 
+If you have installed ```glpk.h``` in '/usr/local/include': 
+```
+make Makefile-glpk
+```
+Otherwise,
+...
+
+#### PhyCLIP-Gurobi
+```
+make Makefile-glpk
+```
