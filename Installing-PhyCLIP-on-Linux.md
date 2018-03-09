@@ -1,21 +1,59 @@
 ## Installing PhyCLIP on Linux
 
-PhyCLIP is installed on Linux-based operating system by building from source. There are currently two distributions of PhyCLIP depending on the user's accessibility to available linear programming (LP) solvers (i.e. Gurobi or GLPK). 
+PhyCLIP is installed on Linux-based operating system by building from source. There are currently two distributions of PhyCLIP depending on the user's accessibility to available linear programming (LP) solvers (i.e. GLPK or Gurobi). GLPK is available as a free open-source package with acceptable performance compared to the commercial Gurobi optimizer that does provide free academic licenses for university users:  
 
 ### Step 1. Obtain prerequisites. 
-You will need the following software installed before building PhyCLIP from source: 
-* g++
+You will need the following software installed before building PhyCLIP and GLPK from source: 
+* gcc/g++
 * make
+* autoconf 
+* automake
+* libtool
+* pkg-config
 
 This prerequisite software can be obtained via apt-get on Ubuntu and other Debian Linux distributions:
 ```
-sudo apt-get install g++ make
+sudo apt-get install build-essential autoconf automake libtool pkg-config
 ```
 
-### Step 2. Install LP solvers 
+### Step 2. Download and install LP solvers 
 
 #### GLPK
+The most recent version of GLPK (available as a tarball, ```glpk-x.y.tar.gz``` where ```x.y``` is the version number) can be downloaded from https://ftp.gnu.org/gnu/glpk/ or from some other mirror sites (details on https://www.gnu.org/software/glpk/). 
+
+```
+cd <path-to-folder-containing-glpk-tarball>
+tar xf glpk-x.y.tar.gz
+cd glpk-x.y 
+./configure
+sudo make install
+```
+
+If you followed the instructions above, the glpk header file (```glpk.h```) required by PhyCLIP would be installed in '\usr\local\include'. You should be the root user or a superuser to enter the ```sudo make install``` command.
+
+If you do not have superuser privilege, you can change the default installation prefix ('/usr/local') to your home directory by ```./configure --prefix=$HOME``` followed by ```make install```. In that case, you will find the header file in '$HOME\include'.
 
 #### Gurobi 
-Gurobi is a commercial linear programming optimizer with free academic licenses available for university users. 
+If you are a university user, you can visit http://www.gurobi.com/registration/academic-license-reg to register and obtain a free full-featured academic license. 
 
+The PhyCLIP-Gurobi distribution uses the Python interface of Gurobi. We recommend that you install Anaconda (https://www.anaconda.com/), a freemium open-source distribution of Python from which you can download and integrate the Gurobi package easily. Instructions are as follows: 
+
+1. Go to https://www.anaconda.com/download/#linux to download the appropriate anaconda installer for Python 2.7 (PhyCLIP is written in Python 2.7). 
+
+2. Assuming you are using a 64-bit Linux, install anaconda version ```x.y.z```  after you have downloaded the installer:   
+```
+bash Anaconda2-x.y.z-Linux-x86_64.sh
+```
+
+3. Check that you have successfully installed anaconda by opening a new terminal and type ```python --version```. You should see: 
+```
+Python 2.7.14 :: Anaconda custom (64-bit)
+```
+
+4. Install Gurobi into Anaconda
+```
+conda config --add channels http://conda.anaconda.org/gurobi
+conda install gurobi
+```
+
+5. Install your Gurobi license. Visit the following [page](http://www.gurobi.com/documentation/7.5/quickstart_linux/retrieving_and_setting_up_.html#section:RetrieveLicense) for instructions. 
