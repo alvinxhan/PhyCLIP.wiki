@@ -1,6 +1,6 @@
 ## Installing PhyCLIP on Linux
 
-PhyCLIP is installed on Linux-based operating system by building from source. There are currently two distributions of PhyCLIP depending on the user's accessibility to available linear programming (LP) solvers (i.e. GLPK or Gurobi). GLPK is available as a free open-source package with acceptable performance compared to the commercial Gurobi optimizer that does provide free academic licenses for university users:  
+PhyCLIP is installed on Linux-based operating system by building from source. There are currently two distributions of PhyCLIP depending on the user's accessibility to available linear programming (LP) solvers (i.e. GLPK or Gurobi). GLPK is available as a free open-source package while the commercial Gurobi optimizer provides free academic licenses for university users.  
 
 ### Step 1. Obtain prerequisites. 
 You will need the following software installed before building PhyCLIP and GLPK from source: 
