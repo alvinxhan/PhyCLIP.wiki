@@ -61,7 +61,7 @@ After registering and requesting for an academic license, you will be brought to
 
 ### Step 3: Build PhyCLIP from source. 
 #### PhyCLIP-GLPK 
-If you have installed ```glpk.h``` in '/usr/local/include': 
+If you have installed ```glpk.h``` in '/usr/local/include' earlier: 
 ```
 make Makefile-glpk
 ```
