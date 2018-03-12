@@ -4,7 +4,7 @@ PhyCLIP is installed on Linux-based operating system by building from source. Th
 
 ### Step 1. Obtain prerequisites. 
 You will need the following software installed before building PhyCLIP and GLPK from source: 
-* gcc/g++
+* gcc (>v4.8.1, supports C++11)
 * make
 * autoconf 
 * automake
@@ -22,16 +22,16 @@ sudo apt-get install build-essential autoconf automake libtool pkg-config
 The most recent version of GLPK (available as a tarball, ```glpk-x.y.tar.gz``` where ```x.y``` is the version number) can be downloaded from https://ftp.gnu.org/gnu/glpk/ or from some other mirror sites (details on https://www.gnu.org/software/glpk/). 
 
 ```
-cd <path-to-folder-containing-glpk-tarball>
+cd <path/to/folder/with/glpk-tarball>
 tar xf glpk-x.y.tar.gz
 cd glpk-x.y 
 ./configure
 sudo make install
 ```
 
-If you followed the instructions above, the glpk header file (```glpk.h```) required by PhyCLIP would be installed in '\usr\local\include'. You should be the root user or a superuser to enter the ```sudo make install``` command.
+If you followed the instructions above, the glpk header (```glpk.h```) and library (```libglpk.a```, and on systems which support shared libraries ```libglpk.so``` as well) required by PhyCLIP would be installed in '\usr\local\include' and '\usr\local\lib' respectively. You should be the root user or a superuser to enter the ```sudo make install``` command.
 
-If you do not have superuser privilege, you can change the default installation prefix ('/usr/local') to your home directory by ```./configure --prefix=$HOME``` followed by ```make install```. In that case, you will find the header file in '$HOME\include'.
+If you do not have superuser privilege, you can change the default installation prefix ('/usr/local') to your home directory by ```./configure --prefix=$HOME``` followed by ```make install```. In that case, you will find the header and library files in '$HOME\include' and '$HOME\lib' instead.
 
 #### Gurobi 
 If you are a university user, you can visit http://www.gurobi.com/registration/academic-license-reg to register and obtain a free full-featured academic license. 
@@ -61,12 +61,16 @@ After registering and requesting for an academic license, you will be brought to
 
 ### Step 3: Build PhyCLIP from source. 
 #### PhyCLIP-GLPK 
-If you have installed ```glpk.h``` in '/usr/local/include' earlier: 
+If you have installed the glpk header and library files in the default '/usr/local' folders: 
 ```
-make Makefile-glpk
+cd phyclip-master/glpk/
+make 
 ```
-Otherwise,
-...
+Otherwise, 
+```
+cd phyclip-master/glpk/
+g++ -g -Wall -std=c++11 phyclip_glpk.cpp -I <path/to/glpk.h> -L <path/to/libglpk.a> -lglpk -lm -o phyclip_glpk
+```
 
 #### PhyCLIP-Gurobi
 ```
