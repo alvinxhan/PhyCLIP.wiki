@@ -29,7 +29,7 @@ cd glpk-x.y
 sudo make install
 ```
 
-If you followed the instructions above, the glpk header (```glpk.h```) and library (```libglpk.a```, and on systems which support shared libraries ```libglpk.so``` as well) required by PhyCLIP would be installed in '\usr\local\include' and '\usr\local\lib' respectively. You should be the root user or a superuser to enter the ```sudo make install``` command.
+If you followed the instructions above, the glpk header (```glpk.h```) and library (```libglpk.a```, and on systems which support shared libraries ```libglpk.so``` as well) required by PhyCLIP would be installed in '/usr/local/include' and '/usr/local/lib' respectively. You should be the root user or a superuser to enter the ```sudo make install``` command.
 
 If you do not have superuser privilege, you can change the default installation prefix ('/usr/local') to your home directory by ```./configure --prefix=$HOME``` followed by ```make install```. In that case, you will find the header and library files in '$HOME\include' and '$HOME\lib' instead.
 
@@ -74,5 +74,6 @@ g++ -g -Wall -std=c++11 phyclip_glpk.cpp -I <path/to/glpk.h> -L <path/to/libglpk
 
 #### PhyCLIP-Gurobi
 ```
-make Makefile-glpk
+cd phyclip-master/gurobi/
+make
 ```
