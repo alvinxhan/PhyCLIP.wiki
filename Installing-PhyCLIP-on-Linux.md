@@ -4,7 +4,7 @@ PhyCLIP is installed on Linux-based operating system by building from source. Th
 
 ### Step 1. Obtain prerequisites. 
 You will need the following software installed before building PhyCLIP and GLPK from source: 
-* gcc (>v4.8.1, supports C++11)
+* gcc (>v4.8.1, C++11 supported)
 * make
 * autoconf 
 * automake
