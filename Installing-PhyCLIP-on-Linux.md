@@ -39,16 +39,16 @@ If you are a university user, you can visit http://www.gurobi.com/registration/a
 
 The PhyCLIP-Gurobi distribution uses the Python interface of Gurobi. We recommend that you install Anaconda (https://www.anaconda.com/), a freemium open-source distribution of Python from which you can download and integrate the Gurobi package easily. Instructions are as follows: 
 
-1. Go to https://www.anaconda.com/download/#linux to download the appropriate anaconda installer for Python 2.x (PhyCLIP-Gurobi is written in Python 2.x). 
+1. Go to https://www.anaconda.com/download/#linux to download the appropriate anaconda installer for Python. 
 
 2. Assuming you are using a 64-bit Linux, install anaconda version ```x.y.z```  after you have downloaded the installer:   
 ```
 bash Anaconda2-x.y.z-Linux-x86_64.sh
 ```
 
-3. Check that you have successfully installed anaconda by opening a new terminal and type ```python --version```. You should see: 
+3. Check that you have successfully installed anaconda by opening a new terminal and type ```python --version```. If you have downloaded Python 2.x, you should see: 
 ```
-Python 2.7.14 :: Anaconda custom (64-bit)
+Python 2.x :: Anaconda custom (64-bit)
 ```
 
 4. Install Gurobi into Anaconda
