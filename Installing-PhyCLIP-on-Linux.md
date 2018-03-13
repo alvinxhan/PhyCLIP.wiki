@@ -67,11 +67,14 @@ If you have installed the glpk header and library files in the default '/usr/loc
 cd phyclip-master/glpk/
 make 
 ```
-Otherwise, 
+Otherwise, compile the executable with arguments of the folder paths where glpk.h and libglpk.a were installed.  
 ```
 cd phyclip-master/glpk/
-g++ -g -Wall -std=c++11 phyclip_glpk.cpp -I <path/to/glpk.h> -L <path/to/libglpk.a> -lglpk -lm -o phyclip_glpk
+g++ -g -Wall -std=c++11 phyclip_glpk.cpp -I <path/to/folder/glpk.h> -L <path/to/folder/libglpk.a> -lglpk -lm -o phyclip_glpk
 ```
+If you have used $HOME as your prefix earlier, the arugments will be ```-I $HOME/include -L $HOME/lib```.   
+
+After compiling, you will generate the ```phyclip_glpk``` executable.
 
 #### PhyCLIP-Gurobi
 ```
