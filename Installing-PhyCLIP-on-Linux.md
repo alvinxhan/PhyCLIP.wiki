@@ -12,7 +12,7 @@ You will need the following software installed before building PhyCLIP and GLPK 
 * pkg-config
 * Python (We reccomend the Anaconda distirbution of Python, see below)
 
-This prerequisite software can be obtained via apt-get on Ubuntu and other Debian Linux distributions:
+All of the above prerequisite software, except Python, can be obtained via apt-get on Ubuntu and other Debian Linux distributions:
 ```
 sudo apt-get install build-essential autoconf automake libtool pkg-config
 ```
