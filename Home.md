@@ -8,6 +8,5 @@ PhyCLIP is an integer linear programming (ILP) approach that optimally delineate
 A manuscript describing PhyCLIP is available here:  
 MANUSCRIPT LINK
 
-[Installation](https://github.com/alvinxhan/PhyCLIP/wiki/Installation)
-
+[Installation](https://github.com/alvinxhan/PhyCLIP/wiki/Installation)  
 [Usage guide](https://github.com/alvinxhan/PhyCLIP/wiki/Usage-guide)
