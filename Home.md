@@ -9,4 +9,5 @@ A manuscript describing PhyCLIP is available here:
 MANUSCRIPT LINK
 
 [Installation](https://github.com/alvinxhan/PhyCLIP/wiki/Installation)
+
 [Usage guide](https://github.com/alvinxhan/PhyCLIP/wiki/Usage-guide)
