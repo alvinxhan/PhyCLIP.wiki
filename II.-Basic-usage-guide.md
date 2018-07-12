@@ -1,5 +1,5 @@
 ## Step 0: Rooting your phylogenetic tree. 
-As PhyCLIP incorporates topological information of the tree for clustering, prior to running PhyCLIP, we advise that you **root** your input phylogenetic tree with the appropriate outgroup,or if you are unsure, by its mid-point. You can use programs such as FigTree (http://tree.bio.ed.ac.uk/software/figtree/) for tree rooting. Note that the input phylogenetic tree must be in the **NEWICK** format. You can use Figtree as well for file type conversion. 
+As PhyCLIP incorporates topological information of the tree for clustering, prior to running PhyCLIP, we advise that you **root** your input phylogenetic tree with the appropriate outgroup,or if you are unsure, by its mid-point. You can use programs such as [FigTree](http://tree.bio.ed.ac.uk/software/figtree/) for tree rooting. Note that the input phylogenetic tree must be in the **NEWICK** format. You can use Figtree as well for file type conversion. 
 
 ## Step 1: Prepare input file. 
 
