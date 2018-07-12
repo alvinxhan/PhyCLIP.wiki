@@ -8,10 +8,10 @@ Additionally, PhyCLIP also outputs following files for **each run**:
 * **IF** ```--optimise``` flag is called (see [IV. Optimising input parameters](http://github.com/alvinxhan/PhyCLIP/wiki/IV.-Optimising-input-parameters)): 
    * **cluster_optimal_parameter_{_S_}\_{_FDR_}\_{_gamma_}\__{tree_filename}.txt** - same as cluster file above but for the optimal input parameter set. 
    * **tree_optimal_parameter_{_S_}\_{_FDR_}\_{_gamma_}\__{tree_filename}.tre** - same as annotated NEXUS tree file above but for the optimal input parameter set. 
-   * **pdftree_optimal_parameter_{_S_}\_{_FDR_}\_{_gamma_}\__{tree_filename}.pdf** - if ```--pdf_tree``` flag is called (see below)
+   * **pdftree_optimal_parameter_{_S_}\_{_FDR_}\_{_gamma_}\__{tree_filename}.pdf** if ```--pdf_tree``` flag is called (see below)
 
 ## Annotated tree file in PDF format 
-You can retrieve an annotated tree file in PDF format by appending the flag: 
+You can retrieve an annotated tree file (**pdftree_\_{gam\_method}\_{hypo\_test}\_{sol\_index}\_{_S_}\_{_FDR_}\_{_gamma_}\_{tree_filename}.pdf**) in PDF format by appending the flag: 
 ```
 $ phyclip.py --input_file </path/to/input_file.txt> --pdf_tree 
 ``` 
