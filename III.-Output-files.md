@@ -1,0 +1,16 @@
+For **each input parameter set** (_S_, _FDR_, _gamma_), PhyCLIP outputs the following files:  
+1. **cluster\_{gam\_method}\_{hypo\_test}\_{sol\_index}_cs\_fdr\_gam\_{tree_filename}.txt** - Tab-delimited file detailing the cluster-ID of every clustered taxon based on the input (_S_, _FDR_, _gamma_) parameter set. 
+
+2. **tree\_{gam\_method}\_{hypo\_test}\_{sol\_index}\_cs\_fdr\_gam\_{tree_filename}.tre** - NEXUS tree with FigTree annotations of clusters based on the input (cs, fdr, gam) parameter set denoted in the file name.
+
+Additionally, PhyCLIP also outputs following files for **each run**:  
+* **summary-stats_{input_text_filename}.txt** - Tab-delimited file summarizing the statistics of the clustering output (e.g. % clustered, grand mean pairwise patristic distance of clusters and its dispersion, etc.) of **ALL** parameter sets.  
+* **IF** ```--optimise``` flag is called (see [IV. Optimising input parameters](http://github.com/alvinxhan/PhyCLIP/wiki/IV.-Optimising-input-parameters)): 
+   * **cluster_optimal_parameter_{tree_filename}.txt** - same as cluster file above but for the optimal input parameter set. 
+   * **tree_optimal_parameter_{tree_filename}.tre** - same as annotated NEXUS tree file above but for the optimal input parameter set. 
+
+## Annotated tree file in PDF format 
+You can retrieve an annotated tree file in PDF format by appending the flag: 
+```
+$ phyclip.py --input_file </path/to/input_file.txt> --pdf_tree 
+``` 
