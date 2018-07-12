@@ -38,7 +38,9 @@ For a more intermediate resolution (i.e. broadly defined clusters that are still
 $ phyclip.py --input_file </path/to/input_file.txt> --optimise intermediate
 ```
 
-After completing analyses, PhyCLIP will additionally generate the following output files: 
+After completing all analyses, PhyCLIP will additionally generate the following output files: 
 * **cluster\_optimal\_parameter\_{_S_}\_{_FDR_}\_{_gamma_}\__{tree_filename}.txt** - Tab-delimited file detailing the cluster-ID of every clustered taxon for the optimal input parameter set denoted in the filename. 
 * **tree\_optimal\_parameter\_{_S_}\_{_FDR_}\_{_gamma_}\__{tree_filename}.tre** - NEXUS tree with [FigTree](http://tree.bio.ed.ac.uk/software/figtree/) annotations of clusters for the optimal input parameter set denoted in the filename. 
 * **pdftree\_optimal\_parameter\_{_S_}\_{_FDR_}\_{_gamma_}\__{tree_filename}.pdf** if ```--pdf_tree``` flag is called (see [III. Output files](http://github.com/alvinxhan/PhyCLIP/wiki/III.-Output-files))
+
+Alternatively, if you prefer to optimise with a different set of clustering statistics, you can do so by examining the **summary-stats_{input_text_filename}.txt** (see [III. Output files](http://github.com/alvinxhan/PhyCLIP/wiki/III.-Output-files)) which summarizes these statistics for the range of parameter sets analysed. 
