@@ -1,7 +1,7 @@
 For **each input parameter set** (_S_, _FDR_, _gamma_), PhyCLIP outputs the following files:  
 1. **cluster\_{gam\_method}\_{hypo\_test}\_{sol\_index}_{_S_}\_{_FDR_}\_{_gamma_}\_{tree_filename}.txt** - Tab-delimited file detailing the cluster-ID of every clustered taxon based on the input (_S_, _FDR_, _gamma_) parameter set. 
 
-2. **tree\_{gam\_method}\_{hypo\_test}\_{sol\_index}\_{_S_}\_{_FDR_}\_{_gamma_}\_{tree_filename}.tre** - NEXUS tree with FigTree annotations of clusters based on the input (cs, fdr, gam) parameter set denoted in the file name.
+2. **tree\_{gam\_method}\_{hypo\_test}\_{sol\_index}\_{_S_}\_{_FDR_}\_{_gamma_}\_{tree_filename}.tre** - NEXUS tree with [FigTree](http://tree.bio.ed.ac.uk/software/figtree/) annotations of clusters based on the input (cs, fdr, gam) parameter set denoted in the file name.
 
 Additionally, PhyCLIP also outputs following files for **each run**:  
 * **summary-stats_{input_text_filename}.txt** - Tab-delimited file summarizing the clustering statistics (e.g. % clustered, grand mean pairwise patristic distance of clusters and its dispersion, etc.) of **ALL** parameter sets.  
