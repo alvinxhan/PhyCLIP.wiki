@@ -35,6 +35,11 @@ e.g.
 ...
 ```
 
+In your Terminal/Command Prompt: 
+```
+$ phyclip.py --input_file </path/to/input_file.txt> --prior </path/to/prior_input_file.txt> --prior_weights </path/to/prior_weights_input_file.txt>
+```
+
 Note that if the weights are given in floats, PhyCLIP expects the total weight to be 1. Otherwise, PhyCLIP will calculate the normalized weights. 
 
 ## Important
