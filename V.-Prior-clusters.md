@@ -23,11 +23,21 @@ In your Terminal/Command Prompt:
 $ phyclip.py --input_file </path/to/input_file.txt> --prior </path/to/prior_input_file.txt>
 ``` 
 
-By default, be given equal weights (e.g. maintaining that the 5 sequences of prior cluster A should be clustered together in the output is given the same importance as doing so for prior cluster B comprising of 10 sequences)
+By default, equal weights are given to all input prior clusters (e.g. maintaining that the 2 sequences of prior cluster 1 should be clustered together in the output is given the same importance as doing so for prior cluster 2 comprising of 3 sequences). 
 
-If you have justifiable, differential confidence between the input prior clusters, you may also provide 
+If you have justifiable, differential confidence between the input prior clusters, you may also provide weights for the individual prior clusters. To do so, separately prepare the following input: 
+```
+PRIOR-CLUSTER-ID {tab} Weight (int or float)
 
-## Important to note
-There are some key considerations to note when implementing a prior to PhyCLIP:
-1. The final output clusters are secondarily optimised to retain as many sequences of the same prior cluster under the same clade but not the separateness between these prior clusters. Incorporating the latter may bias the statistical distinction between the clusters, which should be based solely on their differential diversity.
-2. Unless the user has justifiable, differential confidence between the input prior clusters, they should, .
+e.g. 
+1{tab}0.2
+2{tab}0.6
+...
+```
+
+Note that if the weights are given in floats, PhyCLIP expects the total weight to be 1. Otherwise, PhyCLIP will calculate the normalized weights. 
+
+## Important
+Note that the final output clusters are secondarily optimised to retain as many sequences of the same prior cluster under the same clade but **NOT** the separateness between these prior clusters. Incorporating the latter may bias the statistical distinction between the clusters, which should be based solely on their differential diversity.
+
+If you do choose to run PhyCLIP with a prior, we highly encourage that you perform a separate analysis **without** the prior, compare the results obtained and decide which clustering configuration best answers your research question. 
