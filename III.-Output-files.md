@@ -6,9 +6,9 @@ For **each input parameter set** (_S_, _FDR_, _gamma_), PhyCLIP outputs the foll
 Additionally, PhyCLIP also outputs following files for **each run**:  
 * **summary-stats_{input_text_filename}.txt** - Tab-delimited file summarizing the clustering statistics (e.g. % clustered, grand mean pairwise patristic distance of clusters and its dispersion, etc.) of **ALL** parameter sets.  
 * **IF** ```--optimise``` flag is called (see [IV. Optimising input parameters](http://github.com/alvinxhan/PhyCLIP/wiki/IV.-Optimising-input-parameters)): 
-   * **cluster_optimal_parameter_{_S_}\_{_FDR_}\_{_gamma_}\__{tree_filename}.txt** - same as cluster file above but for the optimal input parameter set. 
-   * **tree_optimal_parameter_{_S_}\_{_FDR_}\_{_gamma_}\__{tree_filename}.tre** - same as annotated NEXUS tree file above but for the optimal input parameter set. 
-   * **pdftree_optimal_parameter_{_S_}\_{_FDR_}\_{_gamma_}\__{tree_filename}.pdf** if ```--pdf_tree``` flag is called (see below)
+   * **cluster\_optimal\_parameter\_{_S_}\_{_FDR_}\_{_gamma_}\__{tree_filename}.txt** - same as cluster file above but for the optimal input parameter set. 
+   * **tree\_optimal\_parameter\_{_S_}\_{_FDR_}\_{_gamma_}\__{tree_filename}.tre** - same as annotated NEXUS tree file above but for the optimal input parameter set. 
+   * **pdftree\_optimal\_parameter\_{_S_}\_{_FDR_}\_{_gamma_}\__{tree_filename}.pdf** if ```--pdf_tree``` flag is called (see below)
 
 ## Annotated tree file in PDF format 
 You can retrieve an annotated tree file (**pdftree\_{gam\_method}\_{hypo\_test}\_{sol\_index}\_{_S_}\_{_FDR_}\_{_gamma_}\_{tree_filename}.pdf**) in PDF format by appending the flag: 
