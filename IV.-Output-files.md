@@ -5,7 +5,7 @@ For **each input parameter set** (_S_, _FDR_, _gamma_), PhyCLIP outputs the foll
 
 Additionally, PhyCLIP also outputs following files for **each run**:  
 * **summary-stats_{input_text_filename}.txt** - Tab-delimited file summarizing the clustering statistics (e.g. % clustered, grand mean pairwise patristic distance of clusters and its dispersion, etc.) of **ALL** parameter sets.  
-* **IF** ```--optimise``` flag is called (see [Optimising input parameters](http://github.com/alvinxhan/PhyCLIP/wiki/IV.-Optimising-input-parameters)): 
+* **IF** ```--optimise``` flag is called (see [Optimising input parameters](http://github.com/alvinxhan/PhyCLIP/wiki/V.-Optimising-input-parameters)): 
    * **cluster\_optimal\_parameter\_{_S_}\_{_FDR_}\_{_gamma_}\__{tree_filename}.txt** - same as cluster file above but for the optimal input parameter set. 
    * **tree\_optimal\_parameter\_{_S_}\_{_FDR_}\_{_gamma_}\__{tree_filename}.tre** - same as annotated NEXUS tree file above but for the optimal input parameter set. 
    * **pdftree\_optimal\_parameter\_{_S_}\_{_FDR_}\_{_gamma_}\__{tree_filename}.pdf** if ```--pdf_tree``` flag is called (see below)
@@ -20,8 +20,8 @@ $ phyclip.py --input_file </path/to/input_file.txt> --pdf_tree
 Each line of a **cluster\_*.txt** contains the following tab-delimited information over 4 columns (in order):  
 1. Cluster-ID 
 2. Sequence name 
-3. Original (desecendant) Cluster-ID subsumed if ```--subsume_sensitivity_induced_clusters 1``` is flagged (see [Usage guide](http://github.com/alvinxhan/PhyCLIP/wiki/II.-Usage-guide) for more information)
-4. Original (descendant) Cluster-ID subsumed if ```--subsume_subclusters 1``` is flagged (see [Usage guide](http://github.com/alvinxhan/PhyCLIP/wiki/II.-Usage-guide) for more information)
+3. Original (desecendant) Cluster-ID subsumed if ```--subsume_sensitivity_induced_clusters 1``` is flagged (see [Usage guide](http://github.com/alvinxhan/PhyCLIP/wiki/III.-Usage-guide) for more information)
+4. Original (descendant) Cluster-ID subsumed if ```--subsume_subclusters 1``` is flagged (see [Usage guide](http://github.com/alvinxhan/PhyCLIP/wiki/III.-Usage-guide) for more information)
 
 ## tree_*.txt file 
 These tree files are in NEXUS format and annotated with cluster-ID and subtree/node-ID information. The file is written to be opened in [FigTree](http://tree.bio.ed.ac.uk/software/figtree/). 
@@ -37,7 +37,7 @@ The **summary-stats_*.txt** file is tab-delimited and contains the summary stati
 7. FDR-corrected p-values conducted pre- or post- filtering for minimum cluster size (_S_)
 8. Within-cluster divergence limit (_WCL_)
 9. Solution index (if there are multiple solutions, starts from 0) 
-10. % of prior sequences clustered by PhyCLIP (ONLY if you implemented a prior [see [Prior clusters](http://github.com/alvinxhan/PhyCLIP/wiki/V.-Prior-clusters)])
+10. % of prior sequences clustered by PhyCLIP (ONLY if you implemented a prior [see [Prior clusters](http://github.com/alvinxhan/PhyCLIP/wiki/VI.-Prior-clusters)])
 11. Number of clustered sequences 
 12. Total number of sequences in tree
 13. % of sequences clustered by PhyCLIP
