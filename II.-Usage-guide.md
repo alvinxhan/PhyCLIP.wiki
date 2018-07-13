@@ -91,7 +91,7 @@ PhyCLIP currently supports two ways to calculate robust estimator of scale (i.e.
 
 On the other hand, PhyCLIP performs hypothesis testing on the pairwise patristic distance distributions between every pairwise combination of clusters to infer their separateness. The current implementation of PhyCLIP either uses the putative Kolmogorov-Smirnov (KS) test or the Kuiper's test. Although both tests are nonparameteric, **PhyCLIP uses Kuiper’s test by default** as its statistic incorporates both the greatest positive and negative deviations between the two distributions whereas the KS test statistic is defined only by their maximum difference. As a result, the Kuiper’s test becomes equally sensitive to differences to the tails as well as the median of the distributions but the KS test works best when the distributions differ mostly at the median. 
 
-Nonetheless, PhyCLIP allows the user to change the abovementioned statistical methods to their preferred choice by:
+We reccomend that you do **NOT** change the default statistical methods. However, PhyCLIP does allow the user to change them to her preferred choice by:
 * Estimator of scale/Deviation: 
 ```
 $ phyclip --input_file </path/to/input_file.txt> --gam_method {MAD,Qn(default)}
