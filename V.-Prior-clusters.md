@@ -40,9 +40,9 @@ In your Terminal/Command Prompt:
 $ phyclip.py --input_file </path/to/input_file.txt> --prior </path/to/prior_input_file.txt> --prior_weights </path/to/prior_weights_input_file.txt>
 ```
 
-Note that if the weights are given as floats, PhyCLIP expects the total weight to be 1. Otherwise, PhyCLIP will calculate the normalized weights. 
+Note that if the weights are given as floats, PhyCLIP expects the summation of weights across all prior clusters to be 1. Otherwise, PhyCLIP will calculate the normalized weights. 
 
 ## Important
-Note that the final output clusters are secondarily optimised to retain as many sequences of the same prior cluster under the same clade but **NOT** the separateness between these prior clusters. Incorporating the latter may bias the statistical distinction between the clusters, which should be based solely on their differential diversity.
+1. Note that the final output clusters are secondarily optimised to retain as many sequences of the same prior cluster under the same clade but **NOT** the separateness between these prior clusters. Incorporating the latter may bias the statistical distinction between the clusters, which should be based solely on their differential diversity.  
 
-If you do choose to run PhyCLIP with a prior, we highly encourage that you perform a separate analysis **without** the prior, compare the results obtained and decide which clustering configuration best answers your research question. 
+2. If you do choose to run PhyCLIP with a prior, we highly encourage that you perform a separate analysis **without** the prior, compare the results obtained and decide which clustering configuration best answers your research question. 
