@@ -19,7 +19,7 @@ $ conda install gurobi
   Method I: If your machine is connected to the internet via a recognized academic domain (e.g. '.edu' addresss) 
     * Register a FREE account via http://www.gurobi.com/registration/academic-license-reg 
     * Login and access http://user.gurobi.com/download/licenses/free-academic 
-    * Follow instructions on page to retrieve your license or go to [Installation](https://github.com/alvinxhan/PhyCLIP/wiki/I.-Installation) for more details.   
+    * Follow instructions on page to retrieve your license or go to [Installation](https://github.com/alvinxhan/PhyCLIP/wiki/II.-Installation) for more details.   
   
   Method II: If your machine is **NOT** connected via an academic domain but you can verify that you are an academic user.  
     * To be added. 
@@ -34,7 +34,7 @@ $ python setup install
 * Phylogenetic tree in **NEWICK** format.  
   * Tip: Root your phylogenetic tree with an appropriate outgroup. If that is not possible, then by mid-point rooting. You can do this easily with [Figtree](http://tree.bio.ed.ac.uk/software/figtree/). 
 
-* Prepare the following PhyCLIP input text file to run various ranges of input parameters (see [Optimising-input-parameters](http://github.com/alvinxhan/PhyCLIP/wiki/IV.-Optimising-input-parameters) for details).  
+* Prepare the following PhyCLIP input text file to run various ranges of input parameters (see [Optimising-input-parameters](http://github.com/alvinxhan/PhyCLIP/wiki/V.-Optimising-input-parameters) for details).  
 ```
 /path/to/input_newick_tree.nwk
 3-10(1),0.05-0.20(0.05),1-3(0.5)
@@ -51,10 +51,10 @@ $ phyclip.py --input_file </path/to/input_file.txt> --collapse_zero_branch_lengt
 $ phyclip.py --input_file </path/to/input_file.txt> --collapse_zero_branch_lengths 1 --pdf_tree --optimise high
 ```
 
-N.B. The command in either case above will collapse internal nodes with zero branch lengths. See [Usage-guide](http://github.com/alvinxhan/PhyCLIP/wiki/II.-Usage-guide) to understand why this is recommended. 
+N.B. The command in either case above will collapse internal nodes with zero branch lengths. See [Usage-guide](http://github.com/alvinxhan/PhyCLIP/wiki/III.-Usage-guide) to understand why this is recommended. 
 
 4. **Analyse results** 
 * Open **pdftree_optimal_parameter_{S}_{FDR}_{gamma}__{tree_filename}.pdf** for quick check of the clustering output with the optimal set of input parameter. 
 * Alternatively, if you are using [Figtree](http://tree.bio.ed.ac.uk/software/figtree/), you can also check the output annotated NEXUS tree file **tree_optimal_parameter_{S}_{FDR}_{gamma}__{tree_filename}.tre**
 * A text file listing your sequences and their respective cluster-ID can be found in **cluster_optimal_parameter_{S}_{FDR}_{gamma}__{tree_filename}.txt**
-* If the clustering result with the optimal set of input parameter is unsatisfactory, you can examine the **summary-stats_{input_text_filename}.txt** file to determine which parameter set ran generated a more ideal clustering result for you (see [Output files](http://github.com/alvinxhan/PhyCLIP/wiki/III.-Output-files) and [Optimising-input-parameters](http://github.com/alvinxhan/PhyCLIP/wiki/IV.-Optimising-input-parameters) for more details).
+* If the clustering result with the optimal set of input parameter is unsatisfactory, you can examine the **summary-stats_{input_text_filename}.txt** file to determine which parameter set ran generated a more ideal clustering result for you (see [Output files](http://github.com/alvinxhan/PhyCLIP/wiki/IV.-Output-files) and [Optimising-input-parameters](http://github.com/alvinxhan/PhyCLIP/wiki/V.-Optimising-input-parameters) for more details).
