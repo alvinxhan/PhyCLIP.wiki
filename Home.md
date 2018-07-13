@@ -1,4 +1,4 @@
-## PhyCLIP (_Phylogenetic Clustering by Linear Integer Programming_)
+# PhyCLIP (_Phylogenetic Clustering by Linear Integer Programming_)
 
 PhyCLIP is an integer linear programming (ILP) approach that optimally delineates a tree into statistically-principled clusters. Other than a **_rooted_** phylogeny, 3 additional inputs are required from the user: 
 1. Minimum number of sequences (_S_) that can be quantified as a cluster.
