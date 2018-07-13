@@ -15,3 +15,11 @@ You can retrieve an annotated tree file (**pdftree\_{gam\_method}\_{hypo\_test}\
 ```
 $ phyclip.py --input_file </path/to/input_file.txt> --pdf_tree 
 ``` 
+
+## cluster_ file 
+Each line of **cluster\_{gam\_method}\_{hypo\_test}\_{sol\_index}_{_S_}\_{_FDR_}\_{_gamma_}\_{tree_filename}.txt** or **cluster\_optimal\_parameter\_{_S_}\_{_FDR_}\_{_gamma_}\__{tree_filename}.txt** contain the following tab-delimited information over 4 columns (in order):  
+1. Cluster-ID 
+2. Sequence name 
+3. Original (desecendant) Cluster-ID subsumed if ```--subsume_sensitivity_induced_clusters 1``` is flagged (see [Usage guide](http://github.com/alvinxhan/PhyCLIP/wiki/II.-Usage-guide) for more information)
+4. Original (descendant) Cluster-ID subsumed if ```--subsume_subclusters 1``` is flagged (see [Usage guide](http://github.com/alvinxhan/PhyCLIP/wiki/II.-Usage-guide) for more information)
+
