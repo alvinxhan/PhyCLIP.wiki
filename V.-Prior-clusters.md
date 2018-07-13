@@ -1,4 +1,6 @@
 ## Running PhyCLIP with prior clustering information 
+N.B. **Prior implementation is ONLY supported with the __Gurobi__ ILP solver (see [Installation](http://github.com/alvinxhan/PhyCLIP/wiki/I.-Installation))**
+
 If prior information that certain sequences should be clustered together is known, PhyCLIP allows the user to input such prior information into the ILP model. Based on a hierarchical multi-objective optimisation approach, PhyCLIP will first optimise the primary objective (i.e. cluster as many sequences as possible) before doing so for the secondary objective, that is to cluster as many prior sequences under the same prior cluster as possible, without degrading the solution quality of the primary objective. 
 
 To implement the prior, additionally prepare the following tab-delimited prior input file: 
