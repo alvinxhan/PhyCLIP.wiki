@@ -1,5 +1,5 @@
 ## Running PhyCLIP with prior clustering information 
-**N.B. Prior implementation is ONLY supported with the __Gurobi__ ILP solver (see [Installation](http://github.com/alvinxhan/PhyCLIP/wiki/I.-Installation))**
+**N.B. Prior implementation is ONLY supported with the __Gurobi__ ILP solver (see [Installation](http://github.com/alvinxhan/PhyCLIP/wiki/II.-Installation))**
 
 If prior information that certain sequences should be clustered together is known, PhyCLIP allows the user to input such prior information into the ILP model. Based on a hierarchical multi-objective optimisation approach, PhyCLIP will first optimise the primary objective (i.e. cluster as many sequences as possible) before doing so for the secondary objective, that is to cluster as many prior sequences under the same prior cluster as possible, without degrading the solution quality of the primary objective. 
 
@@ -18,7 +18,7 @@ e.g.
 
 Each prior cluster should come with a unique prior cluster ID (It doesn't necessarily need to be integers so long as they are unique). 
 
-If you are using the clustering results from a previous PhyCLIP run, you do **NOT** need to prepare the aformentioned file but just use the output cluster file from that run (**cluster\_{gam\_method}\_{hypo\_test}\_{sol\_index}_{_S_}\_{_FDR_}\_{_gamma_}\_{tree_filename}.txt**, see [Output files](http://github.com/alvinxhan/PhyCLIP/wiki/III.-Output-files)) as the prior input file. 
+If you are using the clustering results from a previous PhyCLIP run, you do **NOT** need to prepare the aformentioned file but just use the output cluster file from that run (**cluster\_{gam\_method}\_{hypo\_test}\_{sol\_index}_{_S_}\_{_FDR_}\_{_gamma_}\_{tree_filename}.txt**, see [Output files](http://github.com/alvinxhan/PhyCLIP/wiki/IV.-Output-files)) as the prior input file. 
 
 In your Terminal/Command Prompt: 
 ```
