@@ -2,7 +2,7 @@ PhyCLIP is written in Python 2.7 (no support for Python 3 currently) and depends
 
 To simplify the installation process, we highly reccomend that you use Anaconda, a free and open-source distribution of Python and package management system. Visit http://www.anaconda.com/download/ to download and install the **Python 2.7 version** distribution for your preferred OS. 
 
-### Prerequisite: Python libraries    
+### Prerequisite 1: Python libraries    
 
 PhyCLIP depends on several Python libraries: 
 * numpy, scipy, statsmodels  (mathematical/statistical operations)
@@ -21,7 +21,7 @@ $ pip install ete3
 $ pip install numpy scipy statsmodels
 ```
 
-### Prerequisite: ILP solver 
+### Prerequisite 2: ILP solver 
 PhyCLIP currently supports two ILP solvers. You can choose either **_ONE_** to install depending on your access to these solvers: 
 
 1. **Gurobi** optimizer (http://www.gurobi.com/) is a commercial linear and quadratic programming solver with FREE licenses available for academic users.
