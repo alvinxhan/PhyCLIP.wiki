@@ -18,7 +18,7 @@ e.g.
 
 Each prior cluster should come with a unique prior cluster ID (It doesn't necessarily need to be integers so long as they are unique). 
 
-If you are using the clustering results from a previous PhyCLIP run, you do **NOT** need to prepare the aformentioned file but just use the output cluster file from that run (**cluster\_{gam\_method}\_{hypo\_test}\_{sol\_index}_{_S_}\_{_FDR_}\_{_gamma_}\_{tree_filename}.txt**, see [III. Output files](http://github.com/alvinxhan/PhyCLIP/wiki/III.-Output-files)) as the prior input file. 
+If you are using the clustering results from a previous PhyCLIP run, you do **NOT** need to prepare the aformentioned file but just use the output cluster file from that run (**cluster\_{gam\_method}\_{hypo\_test}\_{sol\_index}_{_S_}\_{_FDR_}\_{_gamma_}\_{tree_filename}.txt**, see [Output files](http://github.com/alvinxhan/PhyCLIP/wiki/III.-Output-files)) as the prior input file. 
 
 In your Terminal/Command Prompt: 
 ```
