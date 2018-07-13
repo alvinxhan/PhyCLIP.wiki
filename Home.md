@@ -12,5 +12,7 @@ We highly encourage that you go through this documentation before starting your 
 
 Contents:  
 I. [Installation](http://github.com/alvinxhan/PhyCLIP/wiki/I.-Installation)  
-II. [Basic Usage guide](https://github.com/alvinxhan/PhyCLIP/wiki/Usage-guide)  
-III. [Optimising input parameters](https://github.com/alvinxhan/PhyCLIP/wiki/Usage-guide)
+II. [Usage guide](http://github.com/alvinxhan/PhyCLIP/wiki/II.-Usage-guide)  
+III. [Output files](https://github.com/alvinxhan/PhyCLIP/wiki/III.-Output-files)
+IV. [Optimising input parameters](https://github.com/alvinxhan/PhyCLIP/wiki/IV.-Optimising-input-parameters)
+V. [Prior clusters](https://github.com/alvinxhan/PhyCLIP/wiki/V.-Prior-clusters)
