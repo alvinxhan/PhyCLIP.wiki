@@ -53,13 +53,13 @@ There are two such options available:
 
 1. Minimum cluster size threshold sensitivity-induced clusters
   ```
-  $ phyclip --input_file </path/to/input_file.txt> --subsume_sensitivity_induced_clusters {0,1}
+  $ phyclip --input_file </path/to/input_file.txt> --subsume_sensitivity_induced_clusters {0,1(default)}
   ```
   PhyCLIP will subsume any sub-clusters <25-th percentile (default) of the output cluster size distribution if the statistical framework of the original output is maintained. You may change the percentile using ```--sensitivity_percentile {INT}``` flag.
 
 2. ALL sub-clusters 
   ```
-  $ phyclip --input_file </path/to/input_file.txt> --subsume_subclusters {0,1}
+  $ phyclip --input_file </path/to/input_file.txt> --subsume_subclusters {0(default),1}
   ```
   PhyCLIP subsumes all sub-clusters into their parent clade if the statistical framework of the original output is maintained. 
 
@@ -100,4 +100,10 @@ $ phyclip --input_file </path/to/input_file.txt> --gam_method {MAD,Qn(default)}
 * Hypothesis testing: 
 ```
 $ phyclip --input_file </path/to/input_file.txt> --hypo_test {Kuiper(default),KolSmi}
+```
+
+### Threads 
+By default, PhyCLIP uses all available CPUs in your machine to speed up the pre-ILP statistical evaluation of the input phylogeny's patristic distance distribution. You can change the number of CPUs used by: 
+```
+$ phyclip --input_file </path/to/input_file.txt> --threads {INT}
 ```
