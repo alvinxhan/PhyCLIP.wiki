@@ -103,7 +103,7 @@ $ phyclip --input_file </path/to/input_file.txt> --hypo_test {Kuiper(default),Ko
 ```
 
 ### Threads 
-By default, PhyCLIP uses all available CPUs in your machine to speed up the pre-ILP statistical evaluation of the input phylogeny's patristic distance distribution. You can change the number of CPUs used by: 
+By default, PhyCLIP uses all available CPUs in your machine to speed up the pre-ILP data parsing and statistical evaluation of the input phylogeny. You can change the number of CPUs used by: 
 ```
 $ phyclip --input_file </path/to/input_file.txt> --threads {INT}
 ```
