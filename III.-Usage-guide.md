@@ -35,7 +35,9 @@ $ phyclip.py --input_file </path/to/input_file.txt>
 ```
 
 ### Collapsing nodes with zero branch lengths 
-As mentioned above, the topology of the tree is incorporated in the clustering construct. As such, internal nodes with zero branch lengths, usually arising from bifurcating trees, may lead to erroneous clustering. For example: 
+As mentioned above, the topology of the tree is incorporated in the clustering construct. As such, internal nodes with zero branch lengths, usually arising from bifurcating trees, may lead to erroneous clustering and over-delineation. For example: 
+
+[[https://github.com/alvinxhan/PhyCLIP/blob/master/doc/comparison_collapse.png]]
 
 PhyCLIP allows the user to collapse all internal nodes with zero branch lengths prior to clustering. By default, any internal node with branch length <= 1e-7 is rounded to zero. You can do so by flagging: 
 ```
