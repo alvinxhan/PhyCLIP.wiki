@@ -60,3 +60,4 @@ The **summary-stats_*.txt** file is tab-delimited and contains the summary stati
 30. Median absolute deviation of inter-cluster patristic distance distribution 
 31. Lowest inter-cluster patristic distance
 32. Highest inter-cluster patristic distance 
+33. Solver version
