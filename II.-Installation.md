@@ -35,6 +35,8 @@ Furthermore, as with any other linear programming problems, it is possible to ob
 
 
 #### Gurobi
+**IMPORTANT: Take note of the version of Gurobi you are using (printed on summary-stats_*.txt file, see [Output files](http://github.com/alvinxhan/PhyCLIP/wiki/IV.-Output-files)).** Gurobi is updated periodically to enhance solver performance. Correspondingly, we do find minor changes to PhyCLIP's clustering results in some cases as a result of Gurobi updates.
+
 The easiest way to install Gurobi is via the Anaconda platform:
 
 1. Make sure you have Anaconda for Python 2.7 installed (see above). 
@@ -46,7 +48,7 @@ $ conda config --add channels http://conda.anaconda.org/gurobi
 $ conda install gurobi
 ```
 
-3. You need to install a Gurobi licence next. Visit http://www.gurobi.com/registration/academic-license-reg to register for a free Gurobi account. Follow the instructions in the verification email from Gurobi to set your password and login to your Gurobi account via http://www.gurobi.com/login. 
+3. You need to install a Gurobi licence next. Visit http://www.gurobi.com/registration/academic-license-reg to register for a free Gurobi account. Follow the instructions in the verification email from Gurobi to set your password and login to your Gurobi account via http://www.gurobi.com/login.
 
 4. You can now access http://user.gurobi.com/download/licenses/free-academic to request for a free academic license. Once requested, you will be brought to the License Detail webpage.
 
