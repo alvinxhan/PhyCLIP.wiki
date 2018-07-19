@@ -39,7 +39,7 @@ As mentioned above, the topology of the tree is incorporated in the clustering c
 
 [[https://github.com/alvinxhan/PhyCLIP/blob/master/doc/comparison_collapse.png]]
 
-PhyCLIP allows the user to collapse all internal nodes with zero branch lengths prior to clustering. By default, any internal node with branch length <= 1e-7 is rounded to zero. You can do so by flagging: 
+PhyCLIP allows the user to collapse all internal nodes with zero branch lengths prior to clustering. By default, any internal node with branch length <= 1e-6 is rounded to zero. You can do so by flagging: 
 ```
 $ phyclip --input_file </path/to/input_file.txt> --collapse_zero_branch_lengths {0,1}
 ``` 
