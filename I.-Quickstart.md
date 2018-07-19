@@ -6,6 +6,7 @@
 * Install dependencies using [Anaconda](http://www.anaconda.com/download/).
 ``` 
 $ conda install -c etetoolkit ete3
+$ conda install -c conda-forge pathos
 $ conda install numpy scipy statsmodels
 ```
 
