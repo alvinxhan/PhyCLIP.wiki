@@ -16,6 +16,8 @@ You can retrieve an annotated tree file (**pdftree\_{gam\_method}\_{hypo\_test}\
 $ phyclip.py --input_file </path/to/input_file.txt> --pdf_tree 
 ``` 
 
+Note that this is **NOT** available if you are running PhyCLIP on a machine without an X server (If you really want an annotated PDF tree, there is a workaround - see https://github.com/etetoolkit/ete/issues/101).
+
 ## cluster_*.txt file 
 Each line of a **cluster\_*.txt** contains the following tab-delimited information over 4 columns (in order):  
 1. Cluster-ID 
@@ -61,3 +63,14 @@ The **summary-stats_*.txt** file is tab-delimited and contains the summary stati
 31. Lowest inter-cluster patristic distance
 32. Highest inter-cluster patristic distance 
 33. Solver version
+
+## Treeinfo file 
+This is technically **NOT** an output file. As pre-ILP data parsing and statistical calculations may take some time, PhyCLIP generates a {tree_filename}_treeinfo.txt file by default when analysing a new phylogenetic tree. This file allows you to quicken the analysis of the SAME tree in future runs.
+```
+$ phyclip --input_file </path/to/input_file.txt> --treeinfo </path/to/{tree_filename}_treeinfo.txt>
+```
+
+Depending on the size of your phylogenetic tree, the filesize of *_treeinfo.txt may be quite large. You can choose NOT to generate the *_treeinfo.txt file by:
+```
+$ phyclip --input_file </path/to/input_file.txt> --no_treeinfo
+```
