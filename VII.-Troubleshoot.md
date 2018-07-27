@@ -1,3 +1,5 @@
+Some errors that we have encountered and how you could go about solving it.
+
 ## OSError: [Errno 24] Too many open files (MAC OSX)
 First, check current configuration: 
 ```
@@ -18,7 +20,10 @@ virtual memory          (kbytes, -v) unlimited
 Increase **open files** values (in this example to 10,000):
 ```
 $ ulimit -Sn 10000
+```
 
+Check that values have been increased before attempting to re-run PhyCLIP. 
+```
 $ ulimit -a 
 core file size          (blocks, -c) 0
 data seg size           (kbytes, -d) unlimited
