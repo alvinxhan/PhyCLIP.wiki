@@ -1,6 +1,6 @@
 Some errors that we have encountered and how you could go about solving it.
 
-## OSError: [Errno 24] Too many open files (Mac)
+## OSError: [Errno 24] Too many open files (MacOS)
 First, check current configuration: 
 ```
 $ ulimit -a
