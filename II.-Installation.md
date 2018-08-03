@@ -97,5 +97,5 @@ Continue to install the pre-requisites, solver and PhyCLIP as per the instructio
 
 When you are done using the Python 2 environment, you can return to your base environment by:  
 ```
-$ source deactivate
+(python2env)$ source deactivate
 ``` 
