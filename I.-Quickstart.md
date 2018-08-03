@@ -1,9 +1,10 @@
 **N.B. We highly encourage that you go through all of the documentation before starting your analysis.**
 
-## Quickstart guide (for **academic users**, Python 2.7 support only)
+## Quickstart guide (for users of an academic institution only)
 
 1. **Installation**  
 * Install dependencies using [Anaconda](http://www.anaconda.com/download/).
+  * **Python 2 only** (Users using Python 3 for base Conda environment can build a separate Python 2 environment - see [Installation](http://github.com/alvinxhan/PhyCLIP/wiki/II.-Installation))
 ``` 
 $ conda install -c etetoolkit ete3
 $ conda install -c conda-forge pathos
