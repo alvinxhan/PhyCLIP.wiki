@@ -38,7 +38,7 @@ For a more intermediate resolution (i.e. broadly defined clusters that are still
 $ phyclip.py --input_file </path/to/input_file.txt> --optimise intermediate
 ```
 
-**We also highly recommend users to collapse internal nodes with zero-branch-length as the topology of the tree is incorporated in the clustering construct (see [Usage guide](http://github.com/alvinxhan/PhyCLIP/wiki/III.-Usage-guide)).** You can do so by appending ```--collapse_zero_branch_lengths 1``` flag to the command above. 
+**We also highly recommend users to collapse internal nodes with zero branch length as the topology of the tree is incorporated in the clustering construct (see [Usage guide](http://github.com/alvinxhan/PhyCLIP/wiki/III.-Usage-guide)).** You can do so by appending ```--collapse_zero_branch_length 1``` flag to the command above. 
 
 After completing all analyses, PhyCLIP will additionally generate the following output files: 
 * **cluster\_optimal\_parameter\_{_S_}\_{_FDR_}\_{_gamma_}\__{tree_filename}.txt** - Tab-delimited file detailing the cluster-ID of every clustered taxon for the optimal input parameter set denoted in the filename. 
