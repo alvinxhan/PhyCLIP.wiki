@@ -34,7 +34,7 @@ $ python setup install
 
 2. **Input files**
 * Phylogenetic tree in **NEWICK** format.  
-  * Tip 1: Root your phylogenetic tree with an appropriate outgroup. If that is not possible, then by mid-point rooting. You can do this easily with [Figtree](http://tree.bio.ed.ac.uk/software/figtree/). 
+  * Tip 1: Root your phylogenetic tree with an appropriate outgroup. You can do this graphically by using [Figtree](http://tree.bio.ed.ac.uk/software/figtree/) or append the flag ```--tree_outgroup <taxon>``` if you know which outgroup to root by. If you are unsure of the appropriate outgroup, you may also root the tree by its mid-point node using the ```--midpoint``` flag.  
   * Tip 2: If your phylogenetic tree is bifurcating, check the largest branch length equivalent of a zero-branch-length internal node. If it is > 1e-6, append the flag ```--equivalent_zero_length <branch_length>```, replacing ```<branch_length>``` with your equivalent length in Step 3 when you run PhyCLIP. 
 
 * Prepare the following PhyCLIP input text file to run various ranges of input parameters (see [Optimising-input-parameters](http://github.com/alvinxhan/PhyCLIP/wiki/V.-Optimising-input-parameters) for details).  
