@@ -7,9 +7,9 @@ PhyCLIP requires the user to provide a phylogenetic tree and 3 parameters:
 ## Step 0: Rooting your phylogenetic tree. 
 As PhyCLIP incorporates topological information of the tree for clustering, prior to running PhyCLIP, we advise that you **root** your input phylogenetic tree with the appropriate outgroup, or if you are unsure, by its mid-point. 
 
-You can use tree visualisation programs such as [FigTree](http://tree.bio.ed.ac.uk/software/figtree/) for tree rooting. Note that the input phylogenetic tree must be in the **NEWICK** format. You can use Figtree as well for file type conversion. 
+You can use tree visualisation programs such as [FigTree](http://tree.bio.ed.ac.uk/software/figtree/) for tree rooting **BEFORE** running PhyCLIP. Note that the input phylogenetic tree must be in the **NEWICK** format. You can use Figtree as well for file type conversion. 
 
-Alternatively, you can also root the tree by command line using the ```--tree_outgroup <taxon>``` flag if you know the name of your outgroup, or use ```--midpoint``` by its mid-point node. 
+Alternatively, you can also root the tree using the ete3 libraries incorporated in PhyCLIP by including the ```--tree_outgroup <taxon>``` flag if you know the name of your outgroup, or use ```--midpoint``` by its mid-point node. 
 
 ## Step 1: Prepare input file. 
 
@@ -33,7 +33,7 @@ You can also run a range of input parameters. This is useful if you would like t
 
 ## Step 2: Running PhyCLIP
 
-### Basic command
+### Minimally-required command
 ```
 $ phyclip.py --input_file </path/to/input_file.txt>
 ```
