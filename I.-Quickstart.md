@@ -1,4 +1,4 @@
-**N.B. We highly encourage that you go through all of the documentation before starting your analysis.**
+**N.B. We highly encourage that you go through the ENTIRE MANUAL before starting your analysis.**
 
 ## Quickstart guide (for users of an academic institution only)
 
