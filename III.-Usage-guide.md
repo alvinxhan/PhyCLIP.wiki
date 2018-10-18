@@ -25,7 +25,7 @@ examples/example.nwk
 5,0.2,1
 ```
 
-You can also run a range of input parameters. This is useful if you would like to obtain the cluster configuration by the optimal input parameters (see [Optimising-input-parameters](https://github.com/alvinxhan/PhyCLIP/wiki/V.-Optimising-input-parameters) for details.). For example, if you choose to test _S_ = 3-10 (increasing by 1), _FDR_ = 0.05-0.20 (increasing by 0.05) and _gamma_ = 1-3 (increasing by 0.5), generate the following input text file:  
+You can (**and should**) choose to run PhyCLIP over a range of input parameters. This is useful if you would like to obtain the cluster configuration by the **optimal input parameters** (see [Optimising-input-parameters](https://github.com/alvinxhan/PhyCLIP/wiki/V.-Optimising-input-parameters) for details.). For example, if you choose to test _S_ = 3-10 (increasing by 1), _FDR_ = 0.05-0.20 (increasing by 0.05) and _gamma_ = 1-3 (increasing by 0.5), generate the following input text file:  
 ```
 /path/to/input_newick_tree.nwk
 3-10(1),0.05-0.20(0.05),1-3(0.5)
@@ -39,7 +39,7 @@ $ phyclip.py --input_file </path/to/input_file.txt>
 ```
 
 ### Collapsing internal nodes with zero branch length
-As mentioned above, the topology of the tree is incorporated in the clustering construct. As such, internal nodes with zero branch lengths, usually arising from bifurcating trees, may lead to erroneous clustering and over-delineation. For example: 
+As mentioned above, the topology of the tree is incorporated in the clustering construct. As such, internal nodes with zero branch lengths, usually arising as representatives of polytomies in bifurcating trees, may lead to erroneous clustering and over-delineation. For example: 
 
 [[https://github.com/alvinxhan/PhyCLIP/blob/master/doc/comparison_collapse.png]]
 
@@ -51,7 +51,7 @@ $ phyclip --input_file </path/to/input_file.txt> --collapse_zero_branch_length {
 You may modify the maximum patristic distance to be rounded to zero by using the ```--equivalent_zero_length <float>``` flag. 
 
 ### Subsuming sub-clusters 
-There may be cases where PhyCLIP is sensitive to clustering clades that minimally satisfies the minimum cluster size threshold (_S_). Note that these supposedly over-delineated clusters are **NOT** errorneous results but optimal clades that satisfy the same statistical requisites as the others.  
+There may be cases where PhyCLIP is sensitive to clustering clades that minimally satisfies the minimum cluster size threshold (_S_). Note that these supposedly over-delineated clusters are **NOT** errorneous results but optimal clusters that satisfy the same statistical requisites as the others.  
 
 Nonetheless, PhyCLIP provides the user the option to subsume such sub-clusters into their parent clade to better facilitate higher level interpretation, subject to if the statistical framework of the original output is maintained.  
 
@@ -63,7 +63,7 @@ There are two such options available:
   ```
   PhyCLIP will subsume any sub-clusters <25-th percentile (default) of the output cluster size distribution if the statistical framework of the original output is maintained. You may change the percentile using ```--sensitivity_percentile {INT}``` flag.
 
-2. ALL sub-clusters 
+2. **ALL** sub-clusters 
   ```
   $ phyclip --input_file </path/to/input_file.txt> --subsume_subclusters {0(default),1}
   ```
