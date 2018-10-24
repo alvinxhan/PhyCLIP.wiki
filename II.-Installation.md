@@ -54,6 +54,8 @@ $ conda install gurobi
 
 4. You can now access http://user.gurobi.com/download/licenses/free-academic to request for a free academic license. Once requested, you will be brought to the License Detail webpage.
 
+<img src="https://github.com/alvinxhan/PhyCLIP/blob/master/doc/license_page1.png" width="400"> <img src="https://github.com/alvinxhan/PhyCLIP/blob/master/doc/license_page2.png" width="400">
+
 5. To install the license, go to Terminal/Command Prompt:  ```$ grbgetkey XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX``` where ```XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX``` is your unique license key shown in the License Detail webpage. Note that an active internet connection from a recognized academic domain (e.g. '.edu' addresss) is required for this step. 
 
 #### GLPK
