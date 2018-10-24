@@ -5,8 +5,10 @@ PhyCLIP is an integer linear programming (ILP) approach that optimally delineate
 2. Multiple of deviations (_gamma_) from the grand median of the mean pairwise sequence patristic distance that defines the within-cluster divergence limit. 
 3. False discovery rate (_FDR_) to infer that the diversity observed for every combinatorial pair of output clusters is significantly distinct from one another.
 
-A manuscript describing PhyCLIP is available here:  
-MANUSCRIPT LINK
+A manuscript describing PhyCLIP is currently available on bioRxiv:  
+Phylogenetic Clustering by Linear Integer Programming (PhyCLIP)
+Alvin Xiaochuan Han, Edyth Parker, Frits Scholer, Sebastian Maurer-Stroh, Colin Russell
+bioRxiv 446716; doi: [https://doi.org/10.1101/446716](https://doi.org/10.1101/446716)
 
 We highly encourage that you go through this documentation before starting your analysis. However, if you would like to promptly run PhyCLIP using the recommended procedure, go to [Quickstart](http://github.com/alvinxhan/PhyCLIP/wiki/I.-Quickstart).
 
