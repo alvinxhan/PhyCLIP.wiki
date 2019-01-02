@@ -12,7 +12,7 @@ PhyCLIP requires several dependencies to be pre-installed. These dependencies ca
   
   <center><img src="https://github.com/alvinxhan/PhyCLIP/blob/master/doc/quickbeg_01.jpg" width="600"/></center>  
   
-  2. Once Anaconda is installed, open **terminal for Linux and Mac OS** or **Anaconda prompt for Windows (instead of regular command prompt)** and install the dependencies by keying in the following commands: 
+  2. Once Anaconda is installed, open **terminal for Linux and Mac OS** or **Anaconda prompt for Windows (instead of regular command prompt)** and install the dependencies by typing the following commands (one line at a time): 
 ``` 
 $ conda install -c etetoolkit ete3  
 $ conda install -c conda-forge pathos  
@@ -25,7 +25,7 @@ $ conda install numpy scipy statsmodels
   For Windows:  
   <center><img src="https://github.com/alvinxhan/PhyCLIP/blob/master/doc/windows_01.jpg" width="500"/></center>  
     
-  3. Next, install Gurobi (linear programming solver) via Anaconda as well.  
+  3. Next, install Gurobi (linear programming solver) via Anaconda as well. In the same terminal/Anconda prompt window, type the following commands (again, one line at a time):    
 ```
 $ conda config --add channels http://conda.anaconda.org/gurobi
 $ conda install gurobi
@@ -34,16 +34,17 @@ $ conda install gurobi
   4. Gurobi is **freely available for users from an academic institutiion** (i.e. your machine is connected to the internet via a recognised academic domain such as an '.edu' address). To obtain the academic Gurobi license:  
 
   * Register for a *free* account via [https://www.gurobi.com/registration/academic-license-reg](http://www.gurobi.com/registration/academic-license-reg).  
-  * Login and access [https://user.gurobi.com/download/licenses/free-academic](https://user.gurobi.com/download/licenses/free-academic) to request for a free academic license.
+
+  * Login and access [https://user.gurobi.com/download/licenses/free-academic](https://user.gurobi.com/download/licenses/free-academic) to request for a free academic license. You should arrive at the following page:  
     <center><img src="https://github.com/alvinxhan/PhyCLIP/blob/master/doc/quickbeg_02.jpg" width="600"/></center>  
     
   * Copy the license command and paste it in a new terminal/command prompt window. **This step will only work if your machine is connected to the internet via an academic domain**.    
     <center><img src="https://github.com/alvinxhan/PhyCLIP/blob/master/doc/quickbeg_03.jpg" width="600"/></center>
     
-  For a Mac or Linux machine:
+  For a Mac or Linux machine, open a new terminal window:
     <center><img src="https://github.com/alvinxhan/PhyCLIP/blob/master/doc/quickbeg_04.jpg" width="600"/></center>
     
-  For a Windows machine, open **Anaconda Prompt**:
+  For a Windows machine, open a new Anaconda prompt window:
     <center><img src="https://github.com/alvinxhan/PhyCLIP/blob/master/doc/windows_02.jpg" width="600"/></center>
   
 
