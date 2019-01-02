@@ -10,10 +10,16 @@ Phylogenetic Clustering by Linear Integer Programming (PhyCLIP)
 Alvin Xiaochuan Han, Edyth Parker, Frits Scholer, Sebastian Maurer-Stroh, Colin Russell
 bioRxiv 446716; doi: [https://doi.org/10.1101/446716](https://doi.org/10.1101/446716)
 
-We highly encourage that you go through this documentation before starting your analysis. However, if you would like to promptly run PhyCLIP using the recommended procedure, go to [Quickstart](http://github.com/alvinxhan/PhyCLIP/wiki/I.-Quickstart).
+**We highly encourage that you go through this documentation before starting your analysis**.  
+
+However, if you would like to promptly run PhyCLIP using the recommended procedure, you may go to:  
+
+  * [Quickstart for **beginners**]() - for those who are new or unfamiliar with terminal/command prompt operations. 
+  * [Quickstart for **advanced users**](http://github.com/alvinxhan/PhyCLIP/wiki/I.-Quickstart-(Advanced-users))
 
 Contents:  
-I. [Quickstart](http://github.com/alvinxhan/PhyCLIP/wiki/I.-Quickstart)  
+I-a. [Quickstart for beginners]()  
+I-b. [Quickstart for advanced users](http://github.com/alvinxhan/PhyCLIP/wiki/I.-Quickstart-(Advanced-users))  
 II. [Installation](http://github.com/alvinxhan/PhyCLIP/wiki/II.-Installation)  
 III. [Usage guide](http://github.com/alvinxhan/PhyCLIP/wiki/III.-Usage-guide)  
 IV. [Output files](http://github.com/alvinxhan/PhyCLIP/wiki/IV.-Output-files)  
