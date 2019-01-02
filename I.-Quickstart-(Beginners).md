@@ -1,6 +1,6 @@
 **N.B. We highly encourage that you go through the ENTIRE MANUAL before starting your analysis.**
 
-_This quickstart guide is meant for beginners who are inexperienced with terminal/command prompt operations. For the quickstart guide written for advanced users, go [here]()._
+_This quickstart guide is meant for beginners who are inexperienced with terminal/command prompt operations. For the quickstart guide written for advanced users, go [here](https://github.com/alvinxhan/PhyCLIP/wiki/I.-Quickstart-(Advanced-users))._
 
 ## Quickstart for beginners
 
@@ -10,7 +10,7 @@ PhyCLIP requires several dependencies to be pre-installed. These dependencies ca
 
   1. Go to [https://www.anaconda.com/download/](https://www.anaconda.com/download/) to download and install the **Python 2.7 version of Anaconda** for your operating system.  
   
-  <center><img src="./quickbeg_01.jpg" width="550"/></center>  
+  <center><img src="https://github.com/alvinxhan/PhyCLIP/blob/master/doc/quickbeg_01.jpg" width="600"/></center>  
   
   2. Once Anaconda is installed, open **terminal for Linux and MAC OS** or **Anaconda prompt for Windows (instead of regular command prompt)** and install the dependencies by keying in the following commands: 
 ``` 
@@ -19,7 +19,7 @@ $ conda install -c conda-forge pathos
 $ conda install numpy scipy statsmodels  
 ```
   
-  <center><img src="./windows_01.jpg" width="400"/></center>  
+  <center><img src="https://github.com/alvinxhan/PhyCLIP/blob/master/doc/windows_01.jpg" width="500"/></center>  
     
   3. Next, install Gurobi (linear programming solver) via Anaconda as well.  
 ```
@@ -27,22 +27,23 @@ $ conda config --add channels http://conda.anaconda.org/gurobi
 $ conda install gurobi
 ```
 
-  4. Gurobi is **freely available for users from an academic institutiion** (i.e. your machine is connected to the internet via a recognised academic domain such as an '.edu' address). To obtain the academic Gurobi license:   
+  4. Gurobi is **freely available for users from an academic institutiion** (i.e. your machine is connected to the internet via a recognised academic domain such as an '.edu' address). To obtain the academic Gurobi license:  
 
-    * Register for a *free* account via [https://www.gurobi.com/registration/academic-license-reg](http://www.gurobi.com/registration/academic-license-reg). 
-    * Login and access [https://user.gurobi.com/download/licenses/free-academic](https://user.gurobi.com/download/licenses/free-academic) to request for a free academic license.
-    <center><img src="./quickbeg_02.jpg" width="550"/></center>  
+  * Register for a *free* account via [https://www.gurobi.com/registration/academic-license-reg](http://www.gurobi.com/registration/academic-license-reg).  
+  * Login and access [https://user.gurobi.com/download/licenses/free-academic](https://user.gurobi.com/download/licenses/free-academic) to request for a free academic license.
+    <center><img src="https://github.com/alvinxhan/PhyCLIP/blob/master/doc/quickbeg_02.jpg" width="600"/></center>  
     
-    * Copy the license command and paste it in a new terminal/command prompt window. **This step will only work if your machine is connected to the internet via an academic domain**.    
-    <center><img src="./quickbeg_03.jpg" width="550"/></center>
+  * Copy the license command and paste it in a new terminal/command prompt window. **This step will only work if your machine is connected to the internet via an academic domain**.    
+    <center><img src="https://github.com/alvinxhan/PhyCLIP/blob/master/doc/quickbeg_03.jpg" width="600"/></center>
     
-    For a Mac or Linux machine:
-    <center><img src="./quickbeg_04.jpg" width="500"/></center>
+  For a Mac or Linux machine:
+    <center><img src="https://github.com/alvinxhan/PhyCLIP/blob/master/doc/quickbeg_04.jpg" width="600"/></center>
     
-    For a Windows machine, open **Anaconda Prompt**:
-    <center><img src="./windows_02.jpg" width="500"/></center>
+  For a Windows machine, open **Anaconda Prompt**:
+    <center><img src="https://github.com/alvinxhan/PhyCLIP/blob/master/doc/windows_02.jpg" width="600"/></center>
   
-    * If your machine is **NOT** connected via a recognised academic domain but you can verify that you are an academic user, email [key@gurobi.com](mailto:key@gurobi.com) to add your internet domain. 
+
+  * If your machine is **NOT** connected via a recognised academic domain but you can verify that you are an academic user, email [key@gurobi.com](mailto:key@gurobi.com) to add your internet domain. 
 
   5. Download and install PhyCLIP via a new terminal/command prompt window. 
   ```
@@ -79,7 +80,7 @@ $ phyclip.py --input_file </path/to/input_file.txt> --collapse_zero_branch_lengt
 ```
   
   Example:  
-  <center><img src="./quickbeg_05.jpg"/></center>
+  <center><img src="https://github.com/alvinxhan/PhyCLIP/blob/master/doc/quickbeg_05.jpg"/></center>
 
   N.B. The command in both cases above will collapse internal nodes with zero branch lengths. See [Usage-guide](http://github.com/alvinxhan/PhyCLIP/wiki/III.-Usage-guide) to understand why this is recommended. 
 
