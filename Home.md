@@ -14,11 +14,11 @@ bioRxiv 446716; doi: [https://doi.org/10.1101/446716](https://doi.org/10.1101/44
 
 However, if you would like to promptly run PhyCLIP using the recommended procedure, you may go to:  
 
-  * [Quickstart for **beginners**]() - for those who are new or unfamiliar with terminal/command prompt operations. 
+  * [Quickstart for **beginners**](http://github.com/alvinxhan/PhyCLIP/wiki/I.-Quickstart-(Beginners)) - for those who are new or unfamiliar with terminal/command prompt operations. 
   * [Quickstart for **advanced users**](http://github.com/alvinxhan/PhyCLIP/wiki/I.-Quickstart-(Advanced-users))
 
 Contents:  
-I-a. [Quickstart for beginners]()  
+I-a. [Quickstart for beginners](http://github.com/alvinxhan/PhyCLIP/wiki/I.-Quickstart-(Beginners))  
 I-b. [Quickstart for advanced users](http://github.com/alvinxhan/PhyCLIP/wiki/I.-Quickstart-(Advanced-users))  
 II. [Installation](http://github.com/alvinxhan/PhyCLIP/wiki/II.-Installation)  
 III. [Usage guide](http://github.com/alvinxhan/PhyCLIP/wiki/III.-Usage-guide)  
