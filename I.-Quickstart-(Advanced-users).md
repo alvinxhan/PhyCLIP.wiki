@@ -1,6 +1,6 @@
 **N.B. We highly encourage that you go through the ENTIRE MANUAL before starting your analysis.**
 
-## Quickstart guide (for users of an academic institution only)
+## Quickstart guide for advanced users
 
 1. **Installation**  
 * Install dependencies using [Anaconda](http://www.anaconda.com/download/).
@@ -24,7 +24,7 @@ $ conda install gurobi
     * Follow instructions on page to retrieve your license or go to [Installation](https://github.com/alvinxhan/PhyCLIP/wiki/II.-Installation) for more details.   
   
   Method II: If your machine is **NOT** connected via an academic domain but you can verify that you are an academic user.  
-    * To be added. 
+    * Email [key@gurobi.com](mailto:key@gurobi.com) and request peeps over at Gurobi to add your academic internet domain. 
 
 * Download and install PhyCLIP 
 ```
