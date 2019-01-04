@@ -81,12 +81,15 @@ $ phyclip.py --input_file </path/to/input_file.txt> --collapse_zero_branch_lengt
 ```
 $ phyclip.py --input_file </path/to/input_file.txt> --collapse_zero_branch_length 1 --pdf_tree --optimise high
 ```
-  
-  Example:  
-  <center><img src="https://github.com/alvinxhan/PhyCLIP/blob/master/doc/quickbeg_05.jpg"/></center>
+
+  **Tip**: Add ```--subsume_subclusters 1``` flag if you want subsume any subclusters into their parent clusters without violating the stipulated statistical framework. This helps should you want to avoid over-delineation (e.g. nomenclature building).  
 
   N.B. The command in both cases above will collapse internal nodes with zero branch lengths. See [Usage-guide](http://github.com/alvinxhan/PhyCLIP/wiki/III.-Usage-guide) to understand why this is recommended. 
-
+ 
+  Example:  
+  <center><img src="https://github.com/alvinxhan/PhyCLIP/blob/master/doc/quickbeg_05.jpg"/></center>
+  
+<br><br>
 **3. Analyse results. All result files will be created in the same folder containing the input text file.**  
 
   Note: {S} = minimum number of taxa in a cluster; {FDR} = false discovery rate of clusters with statistically distinct pairwise patristic distance distributions; {gamma} = allowable absolute deviations from the grand median pairwise patristic distance that defines the within-cluster divergence limit. 
