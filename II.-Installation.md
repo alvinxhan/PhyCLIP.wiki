@@ -31,7 +31,7 @@ PhyCLIP currently supports two ILP solvers. You can choose either **_ONE_** to i
 1. **Gurobi** optimizer (http://www.gurobi.com/) is a commercial linear and quadratic programming solver with FREE licenses available for academic users.
 2. **GLPK** (GNU Linear Programming Kit, http://www.gnu.org/software/glpk/) is a free and open-source package intended for solving large-scale linear programming, mixed integer programming, and other related problems.
 
-If you are a university user (i.e. you have internet access from a recognized academic domain, e.g. '.edu' addresss), **we highly reccomend running PhyCLIP with the Gurobi solver**. GLPK performs poorly in terms of both speed and solvability (GLPK version 4.65 solved only 2 of the 87 standard test-set mixed-integer programming models whereas Gurobi is the fastest solver for all 87 benchmark problems, see http://plato.asu.edu/ftp/milpc.html). 
+If you are a university user (i.e. you have internet access from a recognized academic domain, e.g. '.edu' addresss), **we highly reccomend running PhyCLIP with the Gurobi solver**. GLPK performs poorly in terms of both speed and solvability (Gurobi v. 8.1 solved all 40 benchmark simplex LP problems whereas GLPK v. 4.65 only solved 31 of them with a geometric mean time that is 52 times longer compared to Gurobi, see http://plato.asu.edu/talks/informs2018.pdf). 
 
 Furthermore, as with any other linear programming problems, it is possible to obtain multiple optimal solutions. Currently, GLPK can only return ONE solution that is guaranteed to be the global optimal if and only if the feasible region is convex and bounded. However, this may not always be the case. Gurobi, on the other hand, generates a solution pool which may include > 1 optimal solution.
 
