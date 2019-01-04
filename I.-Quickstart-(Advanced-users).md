@@ -49,10 +49,11 @@ $ python setup install
 $ phyclip.py --input_file </path/to/input_file.txt> --collapse_zero_branch_length 1 --pdf_tree --optimise intermediate 
 ```
 
-* For high-resolution clustering (i.e. phylogenetic tree delineated into a large number of small, high confidence clusters with low average internal divergence, tolerating a higher number of unclustered sequences): 
+* For high-resolution clustering (i.e. phylogenetic tree delineated into a large number of small, high confidence clusters with low average internal divergence, tolerating a higher number of unclustered sequences):  
 ```
 $ phyclip.py --input_file </path/to/input_file.txt> --collapse_zero_branch_length 1 --pdf_tree --optimise high
-```
+```  
+**Tip**: Add ```--subsume_subclusters 1``` flag if you want subsume any subclusters into their parent clusters without violating the stipulated statistical framework. This helps should you want to avoid over-delineation (e.g. nomenclature building).  
 
 N.B. The command in either case above will collapse internal nodes with zero branch lengths. See [Usage-guide](http://github.com/alvinxhan/PhyCLIP/wiki/III.-Usage-guide) to understand why this is recommended. 
 
