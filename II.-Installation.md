@@ -1,13 +1,13 @@
 PhyCLIP is written in Python 2.7 and depends on several python libraries and at least one ILP solver.  
 
-To simplify the installation process, we highly reccomend that you use Anaconda, a free and open-source distribution of Python and package management system. Visit http://www.anaconda.com/download/ to download and install the **Python 2.7 version** distribution for your preferred OS. 
+To simplify the installation process, we highly recommend that you use Anaconda, a free and open-source distribution of Python and package management system. Visit http://www.anaconda.com/download/ to download and install the **Python 2.7 version** distribution for your preferred OS. 
 
 There is no support for Python 3 currently. However, if you are using a Python 3 Conda environment, you can still install/run PhyCLIP by first building a Python 2 Conda environment (see below).
 
 ### Prerequisite 1: Python libraries    
 
 PhyCLIP depends on several Python libraries: 
-* numpy, scipy, statsmodels  (mathematical/statistical operations
+* numpy, scipy, statsmodels  (mathematical/statistical operations)
 * cython
 * ete3 (parsing phylogenetic trees) 
 
@@ -95,7 +95,7 @@ Under the Python 2 environment, install Anaconda for Python 2:
 (python2env)$ conda install anaconda 
 ```
 
-Continue to install the pre-requisites, solver and PhyCLIP as per the instructions above under the same Python 2 environment. Remember to **activate the Python 2 environment everytime you use PhyCLIP**. 
+Continue to install the pre-requisites, solver and PhyCLIP as per the instructions above under the same Python 2 environment. Remember to **activate the Python 2 environment every time you use PhyCLIP**. 
 
 When you are done using the Python 2 environment, you can return to your base environment by:  
 ```
