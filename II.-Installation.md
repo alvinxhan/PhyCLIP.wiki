@@ -8,13 +8,13 @@ There is no support for Python 3 currently. However, if you are using a Python 3
 
 PhyCLIP depends on several Python libraries: 
 * numpy, scipy, statsmodels  (mathematical/statistical operations
-* pathos (multiprocessing)
+* cython
 * ete3 (parsing phylogenetic trees) 
 
 To install the dependencies, go to Terminal (Mac/Linux) or Command/Anaconda Prompt (Windows): 
 ```
 $ conda install -c etetoolkit ete3
-$ conda install -c conda-forge pathos
+$ conda install -c anaconda cython
 $ conda install numpy scipy statsmodels
 
 ```
