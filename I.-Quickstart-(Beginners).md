@@ -15,7 +15,7 @@ PhyCLIP requires several dependencies to be pre-installed. These dependencies ca
   2. Once Anaconda is installed, open **terminal for Linux and Mac OS** or **Anaconda prompt for Windows (instead of regular command prompt)** and install the dependencies by typing the following commands (one line at a time): 
 ``` 
 $ conda install -c etetoolkit ete3  
-$ conda install -c conda-forge pathos  
+$ conda install -c anaconda cython  
 $ conda install numpy scipy statsmodels  
 ```
   
