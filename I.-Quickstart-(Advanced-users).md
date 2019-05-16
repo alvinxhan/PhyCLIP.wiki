@@ -7,7 +7,7 @@
   * **Python 2 only** (Users using Python 3 for base Conda environment can build a separate Python 2 environment - see [Installation](http://github.com/alvinxhan/PhyCLIP/wiki/II.-Installation))
 ``` 
 $ conda install -c etetoolkit ete3
-$ conda install -c conda-forge pathos
+$ conda install -c anaconda cython
 $ conda install numpy scipy statsmodels
 ```
 
