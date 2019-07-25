@@ -19,12 +19,6 @@ $ conda install numpy scipy statsmodels
 
 ```
 
-Alternatively, if you can also use pip:
-```
-$ pip install ete3
-$ pip install numpy scipy statsmodels pathos
-```
-
 ### Prerequisite 2: ILP solver 
 PhyCLIP currently supports two ILP solvers. You can choose either **_ONE_** to install depending on your access to these solvers: 
 
@@ -50,9 +44,9 @@ $ conda config --add channels http://conda.anaconda.org/gurobi
 $ conda install gurobi
 ```
 
-3. You need to install a Gurobi licence next. Visit http://www.gurobi.com/registration/academic-license-reg to register for a free Gurobi account. Follow the instructions in the verification email from Gurobi to set your password and login to your Gurobi account via http://www.gurobi.com/login.
+3. You need to install a Gurobi licence next. Visit https://www.gurobi.com/registration/academic-license-reg to register for a free Gurobi account. Follow the instructions in the verification email from Gurobi to set your password and login to your Gurobi account via http://www.gurobi.com/login.
 
-4. You can now access http://user.gurobi.com/download/licenses/free-academic to request for a free academic license. Once requested, you will be brought to the License Detail webpage.
+4. You can now access https://www.gurobi.com/downloads/end-user-license-agreement-academic/ to request for a free academic license. Once requested, you will be brought to the License Detail webpage.
 
 <img src="https://github.com/alvinxhan/PhyCLIP/blob/master/doc/license_page1.png" width="400"> <img src="https://github.com/alvinxhan/PhyCLIP/blob/master/doc/license_page2.png" width="400">
 
@@ -67,6 +61,8 @@ $ conda install -c conda-forge glpk
 
 Alternatively, you can also install GLPK from source, go to http://ftp.gnu.org/gnu/glpk/ and download the latest distribution of glpk as a tarball. You can find installation information in the documentation provided.
 
+### __WINDOWS__ users
+You may also need to compile C extensions using Microsoft Visual C++ Compiler for Python so that Cython can work properly. You can install that from http://www.microsoft.com/en-us/download/details.aspx?id=44266.
 
 ### Install PhyCLIP 
 
