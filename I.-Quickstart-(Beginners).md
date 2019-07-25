@@ -35,7 +35,7 @@ $ conda install gurobi
 
   * Register for a *free* account via [https://www.gurobi.com/registration/academic-license-reg](http://www.gurobi.com/registration/academic-license-reg).  
 
-  * Login and access [https://user.gurobi.com/download/licenses/free-academic](https://user.gurobi.com/download/licenses/free-academic) to request for a free academic license. You should arrive at the following page:  
+  * Login and access [https://www.gurobi.com/downloads/end-user-license-agreement-academic](https://www.gurobi.com/downloads/end-user-license-agreement-academic) to request for a free academic license. You should arrive at the following page:  
     <center><img src="https://github.com/alvinxhan/PhyCLIP/blob/master/doc/quickbeg_02.jpg" width="600"/></center>  
     
   * Copy the license command and paste it in a new terminal/command prompt window. **This step will only work if your machine is connected to the internet via an academic domain**.    
@@ -49,8 +49,10 @@ $ conda install gurobi
   
 
   * If your machine is **NOT** connected via a recognised academic domain but you can verify that you are an academic user, email [key@gurobi.com](mailto:key@gurobi.com) to add your internet domain. 
+  
+  5. (__WINDOWS__ users only) You may also need to compile C extensions using Microsoft Visual C++ Compiler for Python. You can install that from http://www.microsoft.com/en-us/download/details.aspx?id=44266.
 
-  5. Download and install PhyCLIP via a new terminal/command prompt window. 
+  6. Download and install PhyCLIP via a new terminal/command prompt window. 
   ```
   $ cd /path/to/PhyCLIP-master/
   $ python setup install 
