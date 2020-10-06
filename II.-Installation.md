@@ -78,18 +78,15 @@ If your base Conda environment runs on Python 3, you can build a separate Python
 
 In your terminal/command: 
 ```
-$ conda create -n python2env python=2
+$ conda create -n python2env python=2.7 anaconda
 ```
+
+This will create the python 2 environment and install Anaconda in there. 
 
 Activate the environment:   
 ```
 $ source activate python2env
 ```  
-
-Under the Python 2 environment, install Anaconda for Python 2: 
-```
-(python2env)$ conda install anaconda 
-```
 
 Continue to install the pre-requisites, solver and PhyCLIP as per the instructions above under the same Python 2 environment. Remember to **activate the Python 2 environment every time you use PhyCLIP**. 
 
